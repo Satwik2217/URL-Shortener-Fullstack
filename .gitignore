@@ -1,0 +1,8 @@
+# Dependencies
+/server/node_modules
+
+# Environment variables (CRUCIAL for security)
+/server/.env 
+
+# Optional IDE files
+.vscode/
